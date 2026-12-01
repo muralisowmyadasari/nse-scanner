@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-12-01 16:50:31 IST",
+  "updated_ist": "2026-12-01 17:30:47 IST",
   "stocks": {
     "NSE:TCS": {
       "qualified": false,
@@ -978,6 +978,12 @@
       "above_50": true,
       "above_200": true,
       "cmp": 942.7
+    },
+    "NSE:ANTHEM": {
+      "qualified": false,
+      "above_50": true,
+      "above_200": true,
+      "cmp": 1037.1
     },
     "NSE:NLCINDIA": {
       "qualified": false,
