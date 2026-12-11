@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-12-11 16:35:45 IST",
+  "updated_ist": "2026-12-11 16:56:36 IST",
   "stocks": {
     "NSE:TCS": {
       "qualified": false,
@@ -900,6 +900,12 @@
       "above_50": true,
       "above_200": true,
       "cmp": 406.1
+    },
+    "NSE:BALKRISIND": {
+      "qualified": true,
+      "above_50": true,
+      "above_200": true,
+      "cmp": 2357.0
     },
     "NSE:PNB": {
       "qualified": false,
