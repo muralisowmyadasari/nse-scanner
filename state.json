@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-12-14 15:57:07 IST",
+  "updated_ist": "2026-12-14 17:17:12 IST",
   "stocks": {
     "NSE:TCS": {
       "qualified": false,
@@ -29,7 +29,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 533.65
+      "cmp": 533.6
     },
     "NSE:MCX": {
       "qualified": false,
@@ -635,7 +635,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": true,
-      "cmp": 324.6
+      "cmp": 324.3
     },
     "NSE:INDIANB": {
       "qualified": true,
@@ -773,7 +773,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 2913.0
+      "cmp": 2913.7
     },
     "NSE:PIDILITIND": {
       "qualified": false,
@@ -905,7 +905,7 @@
       "qualified": true,
       "above_50": true,
       "above_200": true,
-      "cmp": 2396.1
+      "cmp": 2393.0
     },
     "NSE:PNB": {
       "qualified": false,
@@ -1079,7 +1079,7 @@
       "qualified": false,
       "above_50": true,
       "above_200": true,
-      "cmp": 12098.0
+      "cmp": 12090.0
     },
     "NSE:MPHASIS": {
       "qualified": false,
@@ -1115,7 +1115,7 @@
       "qualified": false,
       "above_50": true,
       "above_200": true,
-      "cmp": 130195.0
+      "cmp": 130095.0
     },
     "NSE:PETRONET": {
       "qualified": false,
@@ -1145,7 +1145,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 28690.0
+      "cmp": 28700.0
     },
     "NSE:HAVELLS": {
       "qualified": false,
@@ -1199,7 +1199,7 @@
       "qualified": false,
       "above_50": true,
       "above_200": true,
-      "cmp": 120.93
+      "cmp": 121.3
     },
     "NSE:UPL": {
       "qualified": false,
@@ -1277,7 +1277,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": true,
-      "cmp": 523.7
+      "cmp": 526.95
     },
     "NSE:THERMAX": {
       "qualified": false,
@@ -1301,7 +1301,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 1193.8
+      "cmp": 1193.6
     },
     "NSE:360ONE": {
       "qualified": false,
@@ -1337,7 +1337,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 160.95
+      "cmp": 160.9
     },
     "NSE:ABBOTINDIA": {
       "qualified": true,
@@ -1373,7 +1373,7 @@
       "qualified": false,
       "above_50": true,
       "above_200": true,
-      "cmp": 1865.7
+      "cmp": 1884.3
     },
     "NSE:UNITDSPR": {
       "qualified": false,
@@ -1391,7 +1391,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 3880.0
+      "cmp": 3879.2
     },
     "NSE:AIAENG": {
       "qualified": false,
@@ -1427,13 +1427,13 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 77.27
+      "cmp": 77.33
     },
     "NSE:ENDURANCE": {
       "qualified": false,
       "above_50": true,
       "above_200": true,
-      "cmp": 2972.0
+      "cmp": 2970.4
     },
     "NSE:GICRE": {
       "qualified": false,
@@ -1451,7 +1451,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 1508.9
+      "cmp": 1503.4
     },
     "NSE:HDBFS": {
       "qualified": false,
@@ -1475,13 +1475,13 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 27710.0
+      "cmp": 27720.0
     },
     "NSE:HEXT": {
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 489.95
+      "cmp": 491.7
     },
     "NSE:ESCORTS": {
       "qualified": false,
@@ -1493,13 +1493,13 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 257.85
+      "cmp": 256.6
     },
     "NSE:APTECHT": {
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 72.22
+      "cmp": 72.11
     },
     "NSE:HEIDELBERG": {
       "qualified": false,
@@ -1529,7 +1529,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 2954.9
+      "cmp": 2947.1
     },
     "NSE:IRMENERGY": {
       "qualified": false,
