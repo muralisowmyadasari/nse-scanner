@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-12-16 15:56:38 IST",
+  "updated_ist": "2026-12-16 16:11:34 IST",
   "stocks": {
     "NSE:TCS": {
       "qualified": true,
@@ -54,6 +54,12 @@
       "above_50": true,
       "above_200": true,
       "cmp": 407.7
+    },
+    "NSE:BSE": {
+      "qualified": false,
+      "above_50": true,
+      "above_200": true,
+      "cmp": 4030.0
     },
     "NSE:RELIANCE": {
       "qualified": false,
@@ -1139,7 +1145,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 28190.0
+      "cmp": 28290.0
     },
     "NSE:HAVELLS": {
       "qualified": false,
@@ -1235,7 +1241,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 1576.7
+      "cmp": 1580.0
     },
     "NSE:COLPAL": {
       "qualified": false,
@@ -1337,7 +1343,7 @@
       "qualified": true,
       "above_50": true,
       "above_200": true,
-      "cmp": 26890.0
+      "cmp": 26925.0
     },
     "NSE:HUDCO": {
       "qualified": false,
@@ -1385,7 +1391,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 3905.6
+      "cmp": 3886.0
     },
     "NSE:AIAENG": {
       "qualified": false,
@@ -1412,10 +1418,10 @@
       "cmp": 446.15
     },
     "NSE:GLAXO": {
-      "qualified": true,
+      "qualified": false,
       "above_50": true,
       "above_200": true,
-      "cmp": 2809.8
+      "cmp": 2817.5
     },
     "NSE:BAJAJHFL": {
       "qualified": false,
@@ -1469,19 +1475,19 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 27395.0
+      "cmp": 27435.0
     },
     "NSE:HEXT": {
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 495.7
+      "cmp": 497.0
     },
     "NSE:ESCORTS": {
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 2473.8
+      "cmp": 2470.0
     },
     "NSE:SHIVALIK": {
       "qualified": false,
@@ -1523,13 +1529,13 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 3050.0
+      "cmp": 3040.6
     },
     "NSE:IRMENERGY": {
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 229.87
+      "cmp": 229.98
     },
     "NSE:PYRAMID": {
       "qualified": false,
