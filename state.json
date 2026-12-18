@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-12-18 15:44:19 IST",
+  "updated_ist": "2026-12-18 16:06:57 IST",
   "stocks": {
     "NSE:TCS": {
       "qualified": true,
@@ -29,7 +29,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 514.4
+      "cmp": 514.15
     },
     "NSE:MCX": {
       "qualified": false,
@@ -244,8 +244,8 @@
     "NSE:TMCV": {
       "qualified": false,
       "above_50": true,
-      "above_200": false,
-      "cmp": 425.4
+      "above_200": true,
+      "cmp": 425.95
     },
     "NSE:SHRIRAMFIN": {
       "qualified": false,
@@ -347,13 +347,13 @@
       "qualified": false,
       "above_50": true,
       "above_200": true,
-      "cmp": 729.0
+      "cmp": 729.3
     },
     "NSE:NIACL": {
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 143.61
+      "cmp": 143.82
     },
     "NSE:FEDERALBNK": {
       "qualified": false,
@@ -773,7 +773,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 2898.2
+      "cmp": 2897.1
     },
     "NSE:PIDILITIND": {
       "qualified": false,
@@ -851,7 +851,7 @@
       "qualified": false,
       "above_50": true,
       "above_200": true,
-      "cmp": 5598.0
+      "cmp": 5607.5
     },
     "NSE:MFSL": {
       "qualified": false,
@@ -983,13 +983,13 @@
       "qualified": false,
       "above_50": true,
       "above_200": true,
-      "cmp": 1055.3
+      "cmp": 1053.9
     },
     "NSE:NLCINDIA": {
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 230.49
+      "cmp": 229.78
     },
     "NSE:TATACONSUM": {
       "qualified": true,
@@ -1079,7 +1079,7 @@
       "qualified": false,
       "above_50": true,
       "above_200": true,
-      "cmp": 11818.0
+      "cmp": 11838.0
     },
     "NSE:MPHASIS": {
       "qualified": false,
@@ -1103,7 +1103,7 @@
       "qualified": false,
       "above_50": true,
       "above_200": true,
-      "cmp": 3359.6
+      "cmp": 3357.3
     },
     "NSE:MOTILALOFS": {
       "qualified": false,
@@ -1115,7 +1115,7 @@
       "qualified": false,
       "above_50": true,
       "above_200": true,
-      "cmp": 131800.0
+      "cmp": 131825.0
     },
     "NSE:PETRONET": {
       "qualified": false,
@@ -1145,7 +1145,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 28955.0
+      "cmp": 28880.0
     },
     "NSE:HAVELLS": {
       "qualified": false,
@@ -1173,9 +1173,9 @@
     },
     "NSE:JSL": {
       "qualified": false,
-      "above_50": true,
+      "above_50": false,
       "above_200": false,
-      "cmp": 711.7
+      "cmp": 707.35
     },
     "NSE:VMM": {
       "qualified": false,
@@ -1251,9 +1251,9 @@
     },
     "NSE:SUNDARMFIN": {
       "qualified": false,
-      "above_50": false,
+      "above_50": true,
       "above_200": false,
-      "cmp": 4137.4
+      "cmp": 4190.9
     },
     "NSE:IPCALAB": {
       "qualified": false,
@@ -1276,8 +1276,8 @@
     "NSE:AIIL": {
       "qualified": false,
       "above_50": false,
-      "above_200": true,
-      "cmp": 518.3
+      "above_200": false,
+      "cmp": 516.4
     },
     "NSE:THERMAX": {
       "qualified": false,
@@ -1295,13 +1295,13 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 263.5
+      "cmp": 263.65
     },
     "NSE:TORNTPOWER": {
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 1168.5
+      "cmp": 1162.6
     },
     "NSE:360ONE": {
       "qualified": false,
@@ -1361,7 +1361,7 @@
       "qualified": false,
       "above_50": true,
       "above_200": true,
-      "cmp": 341.6
+      "cmp": 343.45
     },
     "NSE:COROMANDEL": {
       "qualified": false,
@@ -1391,19 +1391,19 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 4009.7
+      "cmp": 4008.2
     },
     "NSE:AIAENG": {
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 3146.9
+      "cmp": 3133.6
     },
     "NSE:KPRMILL": {
       "qualified": false,
       "above_50": true,
       "above_200": true,
-      "cmp": 1259.8
+      "cmp": 1258.9
     },
     "NSE:UBL": {
       "qualified": false,
@@ -1421,7 +1421,7 @@
       "qualified": true,
       "above_50": true,
       "above_200": true,
-      "cmp": 2799.1
+      "cmp": 2799.5
     },
     "NSE:BAJAJHFL": {
       "qualified": false,
@@ -1433,7 +1433,7 @@
       "qualified": false,
       "above_50": true,
       "above_200": true,
-      "cmp": 2921.8
+      "cmp": 2925.3
     },
     "NSE:GICRE": {
       "qualified": false,
@@ -1445,13 +1445,13 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 6340.0
+      "cmp": 6252.0
     },
     "NSE:BHARTIHEXA": {
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 1480.0
+      "cmp": 1480.5
     },
     "NSE:HDBFS": {
       "qualified": false,
@@ -1469,43 +1469,43 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 440.15
+      "cmp": 443.2
     },
     "NSE:3MINDIA": {
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 28165.0
+      "cmp": 28135.0
     },
     "NSE:HEXT": {
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 495.1
+      "cmp": 496.5
     },
     "NSE:ESCORTS": {
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 2392.5
+      "cmp": 2388.6
     },
     "NSE:SHIVALIK": {
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 260.3
+      "cmp": 261.3
     },
     "NSE:APTECHT": {
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 71.21
+      "cmp": 71.22
     },
     "NSE:HEIDELBERG": {
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 114.89
+      "cmp": 114.61
     },
     "NSE:RAMASTEEL": {
       "qualified": false,
@@ -1529,7 +1529,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 2994.9
+      "cmp": 2994.2
     },
     "NSE:IRMENERGY": {
       "qualified": false,
@@ -1541,7 +1541,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 143.34
+      "cmp": 143.04
     },
     "NSE:TEJASNET": {
       "qualified": false,
