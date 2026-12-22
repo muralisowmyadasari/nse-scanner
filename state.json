@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-12-22 15:57:07 IST",
+  "updated_ist": "2026-12-22 16:10:46 IST",
   "stocks": {
     "NSE:TCS": {
       "qualified": true,
@@ -635,7 +635,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": true,
-      "cmp": 325.55
+      "cmp": 324.4
     },
     "NSE:INDIANB": {
       "qualified": false,
@@ -821,7 +821,7 @@
       "qualified": false,
       "above_50": true,
       "above_200": true,
-      "cmp": 398.0
+      "cmp": 397.4
     },
     "NSE:TORNTPHARM": {
       "qualified": false,
@@ -851,7 +851,7 @@
       "qualified": false,
       "above_50": true,
       "above_200": true,
-      "cmp": 5445.5
+      "cmp": 5465.8
     },
     "NSE:MFSL": {
       "qualified": false,
@@ -905,7 +905,7 @@
       "qualified": true,
       "above_50": true,
       "above_200": true,
-      "cmp": 2335.0
+      "cmp": 2335.4
     },
     "NSE:PNB": {
       "qualified": false,
@@ -1079,7 +1079,7 @@
       "qualified": false,
       "above_50": true,
       "above_200": true,
-      "cmp": 11508.0
+      "cmp": 11533.0
     },
     "NSE:MPHASIS": {
       "qualified": false,
@@ -1115,7 +1115,7 @@
       "qualified": false,
       "above_50": true,
       "above_200": true,
-      "cmp": 129470.0
+      "cmp": 129590.0
     },
     "NSE:PETRONET": {
       "qualified": false,
@@ -1145,7 +1145,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 28105.0
+      "cmp": 28140.0
     },
     "NSE:HAVELLS": {
       "qualified": false,
@@ -1277,7 +1277,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 508.9
+      "cmp": 509.05
     },
     "NSE:THERMAX": {
       "qualified": false,
@@ -1343,7 +1343,7 @@
       "qualified": false,
       "above_50": true,
       "above_200": false,
-      "cmp": 26545.0
+      "cmp": 26540.0
     },
     "NSE:HUDCO": {
       "qualified": false,
@@ -1397,7 +1397,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 3103.0
+      "cmp": 3107.1
     },
     "NSE:KPRMILL": {
       "qualified": false,
@@ -1433,7 +1433,7 @@
       "qualified": false,
       "above_50": true,
       "above_200": true,
-      "cmp": 2917.1
+      "cmp": 2919.2
     },
     "NSE:GICRE": {
       "qualified": false,
@@ -1445,7 +1445,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 6140.5
+      "cmp": 6133.5
     },
     "NSE:BHARTIHEXA": {
       "qualified": false,
@@ -1469,13 +1469,13 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 435.0
+      "cmp": 434.05
     },
     "NSE:3MINDIA": {
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 27390.0
+      "cmp": 27375.0
     },
     "NSE:HEXT": {
       "qualified": false,
@@ -1493,13 +1493,13 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 261.0
+      "cmp": 256.5
     },
     "NSE:APTECHT": {
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 70.42
+      "cmp": 70.48
     },
     "NSE:HEIDELBERG": {
       "qualified": false,
@@ -1517,7 +1517,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 95.34
+      "cmp": 95.32
     },
     "NSE:VAIBHAVGBL": {
       "qualified": false,
@@ -1535,7 +1535,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 221.63
+      "cmp": 221.42
     },
     "NSE:PYRAMID": {
       "qualified": false,
@@ -1547,7 +1547,7 @@
       "qualified": false,
       "above_50": false,
       "above_200": false,
-      "cmp": 396.0
+      "cmp": 396.3
     },
     "NSE:GRAPHITE": {
       "qualified": false,
