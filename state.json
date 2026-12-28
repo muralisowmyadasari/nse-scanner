@@ -1,5 +1,5 @@
 {
-  "updated_ist": "2026-12-28 18:27:51 IST",
+  "updated_ist": "2026-12-29 02:08:06 IST",
   "stocks": {
     "NSE:TCS": {
       "qualified": false,
@@ -759,7 +759,7 @@
     },
     "NSE:CUMMINSIND": {
       "qualified": false,
-      "above_50": true,
+      "above_50": false,
       "above_200": false,
       "cmp": 4333.0
     },
@@ -950,7 +950,7 @@
       "cmp": 1008.2
     },
     "NSE:FORTIS": {
-      "qualified": true,
+      "qualified": false,
       "above_50": true,
       "above_200": true,
       "cmp": 912.8
@@ -1364,7 +1364,7 @@
       "cmp": 343.0
     },
     "NSE:COROMANDEL": {
-      "qualified": true,
+      "qualified": false,
       "above_50": true,
       "above_200": true,
       "cmp": 2091.0
